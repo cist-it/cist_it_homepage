@@ -136,3 +136,7 @@
     -webkit-text-fill-color: #111827 !important;
   }
 }
+
+html, body {
+  overflow-x: hidden;
+}
