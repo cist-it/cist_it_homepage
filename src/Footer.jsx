@@ -36,7 +36,7 @@ function Footer() {
 
               <NavigationMenuItem>
                 <NavigationMenuLink
-                  href="/clubs"
+                  href="/members"
                   className={`${navigationMenuTriggerStyle()} bg-transparent text-zinc-300 underline underline-offset-4 hover:bg-zinc-800 hover:text-white focus:bg-zinc-800 focus:text-white`}
                 >
                   メンバー
