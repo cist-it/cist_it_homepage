@@ -1,0 +1,11 @@
+{
+  "title": "キャンパスルートラッシュ",
+  "date": "2024-11-24",
+  "members": ["山本 健太", "中村 彩花", "鈴木 優斗"],
+  "languages": ["JavaScript", "Python"],
+  "description": "空きコマ時間と現在地から立ち寄りスポットを提案するハッカソン制作アプリです。",
+  "tags": ["ハッカソン"],
+  "details": "制限時間内に企画から実装・デモ公開までを一気に進め、限られた時間でも迷わず移動できる体験に絞ってまとめました。",
+  "repoUrl": "https://github.com/example/campus-route-rush",
+  "accessUrl": null
+}

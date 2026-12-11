@@ -1,0 +1,11 @@
+{
+  "title": "部室シフト＆活動ログボード",
+  "date": "2024-07-12",
+  "members": ["佐藤 蓮", "高橋 芽衣", "伊藤 陸"],
+  "languages": ["TypeScript", "HTML/CSS"],
+  "description": "部員の在室予定と日々の作業メモを一覧できるWebアプリです。",
+  "tags": ["Webアプリ"],
+  "details": "週ごとの予定をブラウザから素早く更新できるようにし、活動記録を後から振り返りやすく整理しました。",
+  "repoUrl": "https://github.com/example/circle-shift-board",
+  "accessUrl": "https://shift-board.example.jp"
+}

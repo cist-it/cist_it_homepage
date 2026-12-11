@@ -1,0 +1,11 @@
+{
+  "title": "ポートフォリオジェネレーター1",
+  "date": "2024-03-18",
+  "members": ["田中 健太"],
+  "languages": ["JavaScript", "TypeScript"],
+  "description": "Markdownで書いた経歴や制作物から静的サイトを生成するCLIツールです。",
+  "tags": ["Unity"],
+  "details": "テンプレートに沿って制作実績を整理するだけで、公開用のページ一式を出力できるようにしました。",
+  "repoUrl": "",
+  "accessUrl": "https://portfolio-cli.example.jp"
+}

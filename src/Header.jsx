@@ -38,13 +38,13 @@ function Menu() {
 
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to="/member">メンバー</Link>
+            <Link to="/members">メンバー</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
 
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to="/project">プロジェクト</Link>
+            <Link to="/projects">プロジェクト</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>
@@ -81,12 +81,12 @@ function Header() {
       bg-white border-b border-gray-500
       sticky top-0 z-50 
     ">
-      <a href="/" className="flex items-center gap-2">
+      <Link to="/" className="flex items-center gap-2">
         <img src="./logo.svg" className="h-12 w-12 object-contain" alt="CIST IT COMMUNITY"/>
         <span className="font-bold text-lg sm:text-xl whitespace-nowrap">
           CIST IT COMMUNITY
         </span>
-      </a>
+      </Link>
       <div className="sm:ml-auto">
         <Menu />
       </div>
