@@ -26,13 +26,6 @@ const TABS = [
     affiliation: (m) => (m.graduationYear ? `${m.graduationYear}年度卒` : "卒業生"),
     sort: (a, b) => (b.graduationYear ?? 0) - (a.graduationYear ?? 0),
   },
-  {
-    value: "advisors",
-    label: "顧問",
-    empty: "顧問の登録はありません。",
-    affiliation: () => "顧問",
-    sort: () => 0,
-  },
 ];
 
 function MemberCard({ member, affiliation }) {
@@ -41,7 +34,7 @@ function MemberCard({ member, affiliation }) {
       <img
         src={member.icon}
         alt={member.name}
-        className="w-28 h-28 rounded-full object-cover shrink-0"
+        className="w-28 h-28 rounded-full object-cover shrink-0 select-none pointer-events-none"
       />
       <div className="flex flex-col">
         <h2 className="text-xl font-bold">{member.name}</h2>

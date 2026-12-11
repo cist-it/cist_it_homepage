@@ -1,0 +1,11 @@
+{
+  "title": "ダッシュアリーナ3D",
+  "date": "2024-10-05",
+  "members": ["田中 陽菜", "渡辺 翔"],
+  "languages": ["C#"],
+  "description": "ステージのギミックを避けながらゴールを目指す3Dアクションゲームです。",
+  "tags": ["Unity"],
+  "details": "新入生や来場者が短時間でも直感的に遊べるよう、ジャンプとダッシュの操作感やステージ構成を調整しました。",
+  "repoUrl": "https://github.com/example/dash-arena-3d",
+  "accessUrl": "https://dash-arena.example.jp"
+}

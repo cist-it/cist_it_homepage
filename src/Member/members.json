@@ -89,13 +89,5 @@
       "icon": "/member_icons/aaa.jpg",
       "description": "社会人になってからもサークルのつながりを大切にしています。ぜひ気軽に話しかけてください。"
     }
-  ],
-  "advisors": [
-    {
-      "name": "佐々木 先生",
-      "department": "情報システム工学科",
-      "icon": "/member_icons/aaa.jpg",
-      "description": "顧問教員です。活動場所の手配や学内手続きなど、運営面でいつも助けていただいています。"
-    }
   ]
 }

@@ -5,10 +5,12 @@ import "./index.css";
 import App from "./App.jsx";
 import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
+import ScrollToTop from "./ScrollToTop.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
+      <ScrollToTop/>
       <Header />
       <App />
       <Footer />
