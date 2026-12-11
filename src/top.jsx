@@ -144,9 +144,9 @@ function Top() {
   }
 
   return (
-    <main className="w-full flex-1 bg-white text-zinc-900">
+    <main className="w-full flex-1 overflow-x-hidden bg-white text-zinc-900">
       {/* 1. メインビジュアル */}
-      <section className="relative h-[80vh] min-h-[500px] max-h-[820px] w-full overflow-hidden bg-zinc-950">
+      <section className="relative h-[75vh] min-h-[460px] max-h-[820px] w-full overflow-hidden bg-zinc-950 sm:h-[80vh]">
         {IMAGES.map((src, index) => (
           <img
             key={src}
@@ -160,20 +160,20 @@ function Top() {
 
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/20" />
 
-        <div className="relative z-10 mx-auto flex h-full max-w-6xl items-end justify-between px-6 pb-14 sm:px-8 sm:pb-20">
+        <div className="relative z-10 mx-auto flex h-full max-w-6xl items-end justify-between px-6 pb-12 sm:px-8 sm:pb-20">
           {/* タイトルエリア */}
           <div
-            className={`border-l-4 border-white pl-5 transition-all duration-1000 ease-out sm:border-l-[6px] sm:pl-7 ${
+            className={`border-l-4 border-white pl-4 transition-all duration-1000 ease-out sm:border-l-[6px] sm:pl-7 ${
               isLoaded
                 ? "translate-y-0 opacity-100"
                 : "translate-y-6 opacity-0"
             }`}
           >
-            <h1 className="text-4xl font-black leading-[1.05] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.75)] sm:text-6xl md:text-7xl">
+            <h1 className="text-[28px] font-black leading-[1.08] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.75)] sm:text-6xl md:text-7xl">
               CIST IT
               <br className="sm:hidden" /> COMMUNITY
             </h1>
-            <div className="mt-4 h-1 w-16 bg-white/80 sm:mt-5 sm:w-24" />
+            <div className="mt-4 h-1 w-14 bg-white/80 sm:mt-5 sm:w-24" />
           </div>
 
           {/* スライド切り替えバー */}
@@ -194,15 +194,15 @@ function Top() {
         </div>
       </section>
 
-      {/* 2. コンテンツ全体（すべて左揃え・白背景・線なし） */}
-      <div className="mx-auto max-w-6xl space-y-24 px-6 py-16 sm:px-8 sm:py-24">
+      {/* 2. コンテンツ全体（左右の余白 px-6 = 24px） */}
+      <div className="mx-auto max-w-6xl space-y-20 px-6 py-14 sm:space-y-24 sm:px-8 sm:py-24">
         {/* サークルについて */}
         <section>
-          <h2 className="mb-8 border-l-4 border-zinc-900 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
+          <h2 className="mb-6 border-l-4 border-sky-700 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:mb-8 sm:text-3xl">
             サークルについて
           </h2>
 
-          <div className="space-y-6 text-lg leading-9 text-zinc-700 sm:text-xl sm:leading-relaxed">
+          <div className="space-y-5 text-base leading-8 text-zinc-700 sm:space-y-6 sm:text-xl sm:leading-relaxed">
             <p>
               CIST IT COMMUNITYは、公立千歳科学技術大学の学生を中心に活動しているIT系サークルです。
               Webサイトやアプリケーション、Unityを使ったゲーム制作など、幅広いものづくりに取り組んでいます。
@@ -220,18 +220,18 @@ function Top() {
 
         {/* 活動内容 */}
         <section>
-          <h2 className="mb-8 border-l-4 border-zinc-900 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
+          <h2 className="mb-6 border-l-4 border-sky-700 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:mb-8 sm:text-3xl">
             活動内容
           </h2>
 
-          <div className="grid gap-6 sm:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-3 sm:gap-6">
             {ACTIVITIES.map((item) => (
-              <a key={item.title} href={item.href || "#"} className="group block">
-                <Card className="h-full rounded-sm border-zinc-200 bg-white shadow-sm transition-all group-hover:border-zinc-900 group-hover:shadow-md">
+              <a key={item.title} href={item.href || "#"} className="group block min-w-0">
+                <Card className="h-full rounded-sm border-zinc-200 bg-white shadow-sm transition-all group-hover:border-sky-700 group-hover:shadow-md">
                   <CardHeader>
-                    <CardTitle className="flex items-center justify-between text-lg text-zinc-900 group-hover:text-black">
-                      {item.title}
-                      <span className="text-sm font-normal text-zinc-400 transition-transform group-hover:translate-x-1 group-hover:text-zinc-900">
+                    <CardTitle className="flex items-center justify-between gap-2 text-lg text-zinc-900 group-hover:text-sky-700">
+                      <span className="truncate">{item.title}</span>
+                      <span className="shrink-0 text-sm font-normal text-zinc-400 transition-transform group-hover:translate-x-1 group-hover:text-sky-700">
                         →
                       </span>
                     </CardTitle>
@@ -247,25 +247,32 @@ function Top() {
 
         {/* サークル長 */}
         <section>
-          <h2 className="mb-8 border-l-4 border-zinc-900 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
+          <h2 className="mb-6 border-l-4 border-sky-700 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:mb-8 sm:text-3xl">
             サークル長
           </h2>
 
           <Card className="w-full rounded-sm border-zinc-200 bg-white shadow-sm">
-            <CardHeader>
-              <CardTitle className="text-xl text-zinc-900 sm:text-2xl">
-                長屋 晴人
-              </CardTitle>
-              <CardDescription className="text-zinc-500">
-                理工学部 情報システム工学科 2年 / 担当：Web開発・サークル運営
-              </CardDescription>
+            <CardHeader className="flex flex-row items-center gap-4 space-y-0">
+              <img
+                src="/nagaya_icon.png"
+                alt="長屋 晴人のアイコン"
+                className="h-14 w-14 shrink-0 rounded-full border border-zinc-200 bg-zinc-100 object-cover sm:h-16 sm:w-16"
+              />
+              <div className="min-w-0 space-y-1">
+                <CardTitle className="text-xl text-zinc-900 sm:text-2xl">
+                  長屋 晴人
+                </CardTitle>
+                <CardDescription className="text-zinc-500">
+                  理工学部 情報システム工学科 2年 / 担当：Web開発・サークル運営
+                </CardDescription>
+              </div>
             </CardHeader>
 
-            <CardContent className="space-y-4 text-base leading-8 text-zinc-700">
+            <CardContent className="space-y-4 text-sm leading-7 text-zinc-700 sm:text-base sm:leading-8">
               <p>
                 サークルの全体運営やイベントの企画、各部門のサポートなどを担当しています。
               </p>
-              <p className="rounded-sm border border-zinc-200 bg-zinc-50 p-5 text-zinc-700">
+              <p className="rounded-sm border border-zinc-200 bg-zinc-50 p-4 text-zinc-700 sm:p-5">
                 「最初はプログラミングが分からなくても大丈夫です。自分も最初は手探りでしたが、仲間と一緒に作品を作るうちにできることが増えました。興味がある人はぜひ気軽に声をかけてください！」
               </p>
             </CardContent>
@@ -273,7 +280,7 @@ function Top() {
             <CardFooter className="flex justify-end pt-2">
               <Button
                 asChild
-                className="rounded-sm bg-zinc-900 px-6 text-white shadow-md transition-all hover:bg-zinc-800 hover:shadow-lg"
+                className="rounded-sm bg-sky-700 px-6 text-white shadow-md transition-all hover:bg-sky-800 hover:shadow-lg"
               >
                 <a href="/members">ほかのメンバーはこちら →</a>
               </Button>
@@ -283,9 +290,9 @@ function Top() {
 
         {/* プロジェクト */}
         <section>
-          <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="mb-6 flex flex-col items-start justify-between gap-4 sm:mb-8 sm:flex-row sm:items-end">
             <div>
-              <h2 className="border-l-4 border-zinc-900 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
+              <h2 className="border-l-4 border-sky-700 pl-4 text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl">
                 プロジェクト
               </h2>
               <p className="mt-3 text-sm text-zinc-500 sm:text-base">
@@ -301,7 +308,7 @@ function Top() {
                   size="sm"
                   onClick={handlePrevProjects}
                   aria-label="前の6件"
-                  className="rounded-sm border-zinc-300 bg-white text-zinc-800 shadow-sm transition-all hover:border-zinc-900 hover:bg-zinc-50 hover:text-black hover:shadow"
+                  className="rounded-sm border-zinc-300 bg-white text-zinc-800 shadow-sm transition-all hover:border-sky-700 hover:bg-zinc-50 hover:text-sky-700 hover:shadow"
                 >
                   ← 前へ
                 </Button>
@@ -314,7 +321,7 @@ function Top() {
                   size="sm"
                   onClick={handleNextProjects}
                   aria-label="次の6件"
-                  className="rounded-sm border-zinc-300 bg-white text-zinc-800 shadow-sm transition-all hover:border-zinc-900 hover:bg-zinc-50 hover:text-black hover:shadow"
+                  className="rounded-sm border-zinc-300 bg-white text-zinc-800 shadow-sm transition-all hover:border-sky-700 hover:bg-zinc-50 hover:text-sky-700 hover:shadow"
                 >
                   次へ →
                 </Button>
@@ -323,7 +330,7 @@ function Top() {
           </div>
 
           <div
-            className="overflow-hidden py-1"
+            className="touch-pan-y overflow-hidden py-1"
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
           >
@@ -332,15 +339,15 @@ function Top() {
               style={{ transform: `translateX(-${projectPage * 100}%)` }}
             >
               {projectPages.map((pageItems, pageIndex) => (
-                <div key={pageIndex} className="w-full shrink-0 px-0.5">
-                  <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div key={pageIndex} className="w-full min-w-0 shrink-0">
+                  <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
                     {pageItems.map((project) => (
                       <a
                         key={project.title}
                         href={project.href || "#"}
-                        className="group block"
+                        className="group block min-w-0"
                       >
-                        <Card className="h-full rounded-sm border-zinc-200 bg-white shadow-sm transition-all group-hover:border-zinc-900 group-hover:shadow-md">
+                        <Card className="h-full rounded-sm border-zinc-200 bg-white shadow-sm transition-all group-hover:border-sky-700 group-hover:shadow-md">
                           <CardHeader>
                             <div className="mb-2">
                               <Badge
@@ -350,9 +357,9 @@ function Top() {
                                 {project.category}
                               </Badge>
                             </div>
-                            <CardTitle className="flex items-center justify-between text-lg text-zinc-900 group-hover:text-black">
-                              {project.title}
-                              <span className="text-sm font-normal text-zinc-400 transition-transform group-hover:translate-x-1 group-hover:text-zinc-900">
+                            <CardTitle className="flex items-center justify-between gap-2 text-lg text-zinc-900 group-hover:text-sky-700">
+                              <span className="truncate">{project.title}</span>
+                              <span className="shrink-0 text-sm font-normal text-zinc-400 transition-transform group-hover:translate-x-1 group-hover:text-sky-700">
                                 →
                               </span>
                             </CardTitle>
@@ -380,7 +387,7 @@ function Top() {
                     aria-label={`${index + 1}ページ目へ`}
                     className={`h-2 rounded-full transition-all ${
                       index === projectPage
-                        ? "w-6 bg-zinc-900"
+                        ? "w-6 bg-sky-700"
                         : "w-2 bg-zinc-300 hover:bg-zinc-400"
                     }`}
                   />
@@ -390,7 +397,7 @@ function Top() {
 
             <Button
               asChild
-              className="rounded-sm bg-zinc-900 px-8 text-white shadow-md transition-all hover:bg-zinc-800 hover:shadow-lg"
+              className="rounded-sm bg-sky-700 px-8 text-white shadow-md transition-all hover:bg-sky-800 hover:shadow-lg"
             >
               <a href="/projects">すべてのプロジェクトを見る</a>
             </Button>
